@@ -1,0 +1,29 @@
+# Python environments
+.venv/
+.venv312/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw and selected dataset images
+data/raw/
+data/products/
+data/test/
+
+# Generated embeddings
+models/*.npy
+models/*.pth
+models/*.safetensors
+
+# macOS files
+.DS_Store
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/

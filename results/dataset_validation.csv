@@ -1,0 +1,8 @@
+check,count
+Missing images,0
+Corrupted images,0
+Images with duplicate content,0
+Cross-split duplicate hashes,0
+Unmatched test products,0
+Repeated reference product IDs,0
+Repeated image IDs,0

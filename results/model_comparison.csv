@@ -1,0 +1,3 @@
+model,top1_accuracy,top5_accuracy,top10_accuracy,mrr,average_search_time_ms
+resnet50,35.0,48.0,53.0,0.41273326427651424,10.856542529945727
+clip,44.0,53.0,62.0,0.49641106499500715,9.081050009899627

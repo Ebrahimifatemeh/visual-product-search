@@ -1,0 +1,4 @@
+metric,both_correct,resnet50_only_correct,clip_only_correct,both_wrong,p_value,adjusted_p_value,statistically_significant
+Recall@1,30,5,14,51,0.063568115234375,0.190704345703125,False
+Recall@5,40,8,13,39,0.38331031799316406,1.0,False
+Recall@10,46,7,16,31,0.0931396484375,0.2794189453125,False
